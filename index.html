@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aeron Abraham</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    background: url('bg.gif') no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    position: relative;
+  }
+
+  /* Overlay Layer */
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Dark transparent layer */
+    z-index: 0;
+  }
+
+  header, nav, section, footer {
+    position: relative;
+    z-index: 1; /* Keep content above overlay */
+  }
+
+  header {
+    padding: 20px;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  nav {
+    margin-bottom: 30px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  .profile img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 15px;
+  }
+
+  .about {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    max-width: 900px;
+    margin: 0 auto 50px;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid white;
+  }
+
+  .tasks {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    justify-items: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+  }
+
+  .tasks a {
+    display: inline-block;
+    width: 100%;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    border: 2px solid white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: background 0.3s ease;
+  }
+
+  .tasks a:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  .contact {
+    margin-bottom: 50px;
+    font-size: 1.1rem;
+  }
+
+  .contact a {
+    color: white;
+    text-decoration: underline;
+  }
+
+  footer {
+    padding: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<!-- Overlay element -->
+<div class="overlay"></div>
+
+<header>Aeron Abraham</header>
+
+<nav>
+  <a href="#about">About Me</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#tasks">Performance Tasks</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="profile" id="about">
+  <img src="1.jpeg" alt="Aeron Abraham">
+  <div class="about">
+    <p>Hello! I’m Aeron Abraham, a dedicated and passionate student who strives for excellence in everything I do. I enjoy learning new things, facing challenges, and working on projects that push my skills to the next level. This website showcases my works, photos, and performance tasks throughout my journey.</p>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <img src="2.jpeg" alt="Gallery Photo">
+  <img src="3.jpeg" alt="Gallery Photo">
+  <img src="4.jpeg" alt="Gallery Photo">
+  <img src="5.jpeg" alt="Gallery Photo">
+  <img src="6.jpeg" alt="Gallery Photo">
+  <img src="7.jpeg" alt="Gallery Photo">
+  <img src="8.jpeg" alt="Gallery Photo">
+  <img src="9.jpeg" alt="Gallery Photo">
+</section>
+
+<section class="tasks" id="tasks">
+  <a href="#">Performance Task 1</a>
+  <a href="#">Performance Task 2</a>
+  <a href="#">Performance Task 3</a>
+  <a href="#">Performance Task 4</a>
+  <a href="#">Performance Task 5</a>
+  <a href="#">Performance Task 6</a>
+  <a href="#">Performance Task 7</a>
+  <a href="#">Performance Task 8</a>
+  <a href="#">Performance Task 9</a>
+  <a href="#">Performance Task 10</a>
+</section>
+
+<section class="contact" id="contact">
+  <p>Email: <a href="mailto:aeronabraham1011@gmail.com">aeronabraham1011@gmail.com</a></p>
+  <p>Phone: 0945 189 5429</p>
+  <p>Facebook: <a href="https://www.facebook.com/share/19fDLXPhca/" target="_blank">Visit my Facebook</a></p>
+</section>
+
+<footer>
+  &copy; 2025 Aeron Abraham. All rights reserved.
+</footer>
+
+</body>
+</html>
