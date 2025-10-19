@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SellPhone Market</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4fa;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      background-color: #2563eb;
+      color: white;
+      padding: 20px 0;
+    }
+    h1 {
+      margin: 0;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin: 30px;
+    }
+    .card {
+      background: white;
+      width: 270px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 15px;
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .price {
+      color: #2563eb;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .btn {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 5px;
+      margin-top: 8px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background-color: #1e40af;
+    }
+    footer {
+      text-align: center;
+      margin: 30px 0;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📱 SellPhone Market</h1>
+    <p>Affordable Smartphones for Everyone</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/apple/apple-iphone-15-pro-max-2.jpg" alt="iPhone 15 Pro Max">
+      <h2>iPhone 15 Pro Max</h2>
+      <p>Apple’s latest iPhone with a powerful camera and titanium body.</p>
+      <div class="price">₱79,999</div>
+       <div >eto mahal to kaya mo bang bilhin ano? </div>
+      <button class="btn">Buy</button>
+    </div>
+
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/oppo/oppo-reno12-1.jpg" alt="OPPO Reno 12">
+      <h2>OPPO Reno 12</h2>
+      <p>Elegant mid-range phone with great battery life and fast charging.</p>
+      <div class="price">₱23,999</div>
+       <div >bili na  </div>
+      <button class="btn">Buy</button>
+    </div>
+
+    <div class="card">
+      <img src="https://fdn2.gsmarena.com/vv/pics/vivo/vivo-v30-1.jpg" alt="Vivo V30">
+      <h2>Vivo V30</h2>
+      <p>Stylish design with bright display and excellent selfie camera.</p>
+      <div class="price">₱22,499</div>
+      <div >bile na po </div>
+      <button class="btn">Buy</button>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 SellPhone Market | Created by <b>Aeron Abraham</b>
+  </footer>
+
+</body>
+</html>
